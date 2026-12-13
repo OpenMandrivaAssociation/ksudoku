@@ -74,6 +74,5 @@ More information at http://en.wikipedia.org/wiki/Sudoku
 %{_bindir}/ksudoku
 %{_datadir}/applications/*.desktop
 %{_datadir}/ksudoku
-%{_sysconfdir}/xdg/ksudokurc
 %{_iconsdir}/hicolor/*/apps/ksudoku.png
 %{_datadir}/metainfo/*.xml
